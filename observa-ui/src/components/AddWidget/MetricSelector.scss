@@ -1,0 +1,190 @@
+.metric-selector {
+    margin-top: 20px;
+
+    .field-label {
+        display: block;
+        margin-bottom: 10px;
+        font-weight: 600;
+    }
+
+    .metric-selector-empty,
+    .tag-empty,
+    .tag-loading {
+        color: #888;
+        font-size: 13px;
+    }
+
+    .selected-metrics {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .selected-metric-card {
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        overflow: hidden;
+    }
+
+    .selected-metric-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 12px;
+        background: #f7f7f7;
+    }
+
+    .metric-expand-button {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex: 1;
+        border: none;
+        background: transparent;
+        text-align: left;
+        cursor: pointer;
+        color: inherit;
+        min-width: 0;
+
+        strong {
+            overflow-wrap: anywhere;
+        }
+    }
+
+    .metric-expand-icon {
+        font-size: 18px;
+        width: 18px;
+    }
+
+    .remove-metric {
+        border: none;
+        background: transparent;
+        color: #d9534f;
+        font-size: 22px;
+        cursor: pointer;
+        padding: 0 5px;
+    }
+
+    .metric-tag-settings {
+        padding: 12px;
+        border-top: 1px solid #ddd;
+    }
+
+    .tag-instruction {
+        font-size: 13px;
+        color: #777;
+        margin: 0 0 10px;
+    }
+
+    .tag-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .tag-chip {
+        padding: 6px 10px;
+        border: 1px solid #ccc;
+        border-radius: 16px;
+        background: white;
+        cursor: pointer;
+        font-size: 12px;
+
+        &.active {
+            background: #e8f0fe;
+            border-color: #4285f4;
+            color: #1a73e8;
+        }
+    }
+
+    .tag-value-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 10px;
+
+        label {
+            font-size: 13px;
+        }
+
+        select {
+            flex: 1;
+            min-width: 0;
+        }
+    }
+
+    .available-metrics-section {
+        margin-top: 20px;
+
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 10px;
+        }
+    }
+
+    .available-metrics-list {
+        max-height: 220px;
+        overflow-y: auto;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+    }
+
+    .available-metric-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 9px 10px;
+        border-bottom: 1px solid #eee;
+        font-size: 13px;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        span {
+            overflow-wrap: anywhere;
+        }
+
+        button {
+            flex-shrink: 0;
+            border: none;
+            background: transparent;
+            color: #1976d2;
+            cursor: pointer;
+
+            &:disabled {
+                color: #888;
+                cursor: default;
+            }
+        }
+    }
+}
+
+.available-metrics-section {
+    input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 12px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        color: #f8fafc;
+        font-size: 13px;
+        outline: none;
+
+        &::placeholder {
+            color: #94a3b8;
+        }
+
+        &:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+        }
+    }
+}
+

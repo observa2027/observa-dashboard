@@ -1,0 +1,7 @@
+Purpose	URL
+Overall health	http://localhost:8085/actuator/health
+Liveness	http://localhost:8085/actuator/health/liveness
+Readiness	http://localhost:8085/actuator/health/readiness
+Liveness (main port)	http://localhost:8085/livez
+Readiness (main port)	http://localhost:8085/readyz
+Available metrics	http://localhost:8085/actuator/metrics

@@ -1,0 +1,65 @@
+
+.metric-panel {
+    width: 100%;
+    min-width: 0;
+}
+
+.metric-panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+
+    h3 {
+        margin: 0;
+        color: #f8fafc;
+        font-size: 15px;
+    }
+
+    span {
+        color: #60a5fa;
+        font-size: 11px;
+    }
+}
+
+.metric-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.metric-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+
+    th,
+    td {
+        padding: 11px 8px;
+        border-bottom: 1px solid #334155;
+        font-size: 12px;
+    }
+
+    th {
+        color: #94a3b8;
+        font-weight: 500;
+    }
+
+    td {
+        color: #e2e8f0;
+    }
+
+    td:last-child,
+    th:last-child {
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    tr:last-child td {
+        border-bottom: none;
+    }
+}
+
+.metric-table-error {
+    color: #f87171;
+}

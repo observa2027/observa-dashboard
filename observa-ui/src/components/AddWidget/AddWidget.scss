@@ -1,0 +1,111 @@
+
+.add-widget-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.add-widget {
+    width: min(550px, calc(100vw - 32px));
+    max-height: calc(100vh - 48px);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    color: #f8fafc;
+}
+
+.add-widget-header,
+.add-widget-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    border-bottom: 1px solid #263449;
+
+    h2 {
+        margin: 0 0 5px;
+        font-size: 19px;
+    }
+
+    p {
+        margin: 0;
+        color: #94a3b8;
+        font-size: 13px;
+    }
+
+    button {
+        padding: 9px 15px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .close-button {
+        background: #334155;
+        color: white;
+        font-size: 20px;
+    }
+}
+
+.add-widget-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px;
+    overflow-y: auto;
+
+    > input,
+    > select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        background: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 6px;
+        color: white;
+        outline: none;
+    }
+}
+
+.field-label {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.add-widget-footer {
+    justify-content: flex-end;
+    gap: 10px;
+    border-top: 1px solid #263449;
+    border-bottom: none;
+
+    button {
+        background: #334155;
+        color: white;
+
+        &:last-child {
+            background: #2563eb;
+        }
+
+        &:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    }
+}
+
+.add-widget-error {
+    margin: 12px 22px 0;
+    padding: 10px;
+    background: #451a1a;
+    color: #fca5a5;
+    border-radius: 6px;
+    font-size: 13px;
+}

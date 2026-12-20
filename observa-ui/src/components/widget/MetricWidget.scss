@@ -1,0 +1,44 @@
+
+.metric-widget-content {
+    padding: 20px;
+    min-height: 100px;
+}
+
+.metric-values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 20px;
+}
+
+.metric-value-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.metric-value-label {
+    color: #94a3b8;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.metric-value-number {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+
+    strong {
+        color: #f8fafc;
+        font-size: 26px;
+        font-weight: 600;
+    }
+
+    span {
+        color: #94a3b8;
+        font-size: 12px;
+    }
+}
+
+.metric-widget-error {
+    color: #f87171;
+}

@@ -1,0 +1,60 @@
+
+.app {
+    min-height: 100vh;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    height: auto;
+    overflow: visible;
+}
+
+.app-content {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+}
+
+.metric-explorer-panel {
+    position: fixed;
+    top: 50%;
+    right: 24px;
+    transform: translateY(-50%);
+    width: min(850px, calc(100vw - 300px));
+    height: min(680px, calc(100vh - 48px));
+    z-index: 1000;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.metrics-launcher {
+    position: fixed;
+    top: 50%;
+    right: 24px;
+    transform: translateY(-50%);
+    z-index: 1000;
+    padding: 12px 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .metric-explorer-panel {
+        width: calc(100vw - 32px);
+        height: calc(100vh - 32px);
+        right: 16px;
+    }
+}

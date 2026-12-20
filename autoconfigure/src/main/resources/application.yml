@@ -1,0 +1,10 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: observa-spring-boot-autoconfigure
+
+observa:
+  enabled: true
+  dashboard-path: /observa
